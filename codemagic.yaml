@@ -1,0 +1,45 @@
+workflows:
+  ios-unsigned:
+    name: Feather3D 未签名 IPA
+    max_build_duration: 60
+    environment:
+      xcode: latest
+      vars:
+        XCODE_PROJECT: "Feather3D.xcodeproj"
+
+    scripts:
+      - name: 显示 Xcode 版本
+        script: |
+          xcodebuild -version
+
+      # 不做签名：产出未签名 .app，交给 AltStore / SideStore 在设备上签名
+      - name: 编译（不签名）
+        script: |
+          set -o pipefail
+          xcodebuild \
+            -project "$XCODE_PROJECT" \
+            -target Feather3D \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build 2>&1 | tee build.log
+
+      - name: 打包 IPA
+        script: |
+          set -e
+          APP=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          if [ -z "$APP" ]; then
+            echo "没有找到 .app"
+            exit 1
+          fi
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry Feather3D-unsigned.ipa Payload
+          ls -lh Feather3D-unsigned.ipa
+
+    artifacts:
+      - Feather3D-unsigned.ipa
+      - build.log

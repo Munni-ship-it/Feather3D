@@ -1,0 +1,15 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.moved-aside
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 构建产物
+*.ipa
+*.dSYM.zip

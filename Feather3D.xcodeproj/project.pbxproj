@@ -1,0 +1,357 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000101 /* Feather3DApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000201 /* Feather3DApp.swift */; };
+		000000000000000000000102 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000202 /* ContentView.swift */; };
+		000000000000000000000103 /* CanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000203 /* CanvasView.swift */; };
+		000000000000000000000104 /* SketchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000204 /* SketchController.swift */; };
+		000000000000000000000105 /* RealityCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000205 /* RealityCanvas.swift */; };
+		000000000000000000000106 /* StrokeTouchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000206 /* StrokeTouchView.swift */; };
+		000000000000000000000107 /* StrokeMeshBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000207 /* StrokeMeshBuilder.swift */; };
+		000000000000000000000108 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000208 /* Models.swift */; };
+		000000000000000000000109 /* ImageBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000211 /* ImageBuffer.swift */; };
+		000000000000000000000110 /* SSIM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000212 /* SSIM.swift */; };
+		000000000000000000000111 /* CanvasMapping.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000213 /* CanvasMapping.swift */; };
+		000000000000000000000112 /* StrokeRasterizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000214 /* StrokeRasterizer.swift */; };
+		000000000000000000000113 /* StrokeDecomposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000215 /* StrokeDecomposer.swift */; };
+		000000000000000000000114 /* PresetCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000216 /* PresetCodec.swift */; };
+		000000000000000000000115 /* AnalysisSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000217 /* AnalysisSheet.swift */; };
+		000000000000000000000116 /* PresetLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000218 /* PresetLibrary.swift */; };
+		000000000000000000000117 /* Stage3Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000219 /* Stage3Views.swift */; };
+		000000000000000000000118 /* BrushMaterialFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000220 /* BrushMaterialFactory.swift */; };
+		000000000000000000000119 /* BrushInkPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000221 /* BrushInkPreview.swift */; };
+		000000000000000000000120 /* GuidedStrokeBatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000222 /* GuidedStrokeBatcher.swift */; };
+		000000000000000000000121 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000223 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000201 /* Feather3DApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feather3DApp.swift; sourceTree = "<group>"; };
+		000000000000000000000202 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		000000000000000000000203 /* CanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasView.swift; sourceTree = "<group>"; };
+		000000000000000000000204 /* SketchController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchController.swift; sourceTree = "<group>"; };
+		000000000000000000000205 /* RealityCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealityCanvas.swift; sourceTree = "<group>"; };
+		000000000000000000000206 /* StrokeTouchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeTouchView.swift; sourceTree = "<group>"; };
+		000000000000000000000207 /* StrokeMeshBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeMeshBuilder.swift; sourceTree = "<group>"; };
+		000000000000000000000208 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		000000000000000000000209 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000210 /* Feather3D.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Feather3D.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000211 /* ImageBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageBuffer.swift; sourceTree = "<group>"; };
+		000000000000000000000212 /* SSIM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSIM.swift; sourceTree = "<group>"; };
+		000000000000000000000213 /* CanvasMapping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasMapping.swift; sourceTree = "<group>"; };
+		000000000000000000000214 /* StrokeRasterizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeRasterizer.swift; sourceTree = "<group>"; };
+		000000000000000000000215 /* StrokeDecomposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeDecomposer.swift; sourceTree = "<group>"; };
+		000000000000000000000216 /* PresetCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetCodec.swift; sourceTree = "<group>"; };
+		000000000000000000000217 /* AnalysisSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisSheet.swift; sourceTree = "<group>"; };
+		000000000000000000000218 /* PresetLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetLibrary.swift; sourceTree = "<group>"; };
+		000000000000000000000219 /* Stage3Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stage3Views.swift; sourceTree = "<group>"; };
+		000000000000000000000220 /* BrushMaterialFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrushMaterialFactory.swift; sourceTree = "<group>"; };
+		000000000000000000000221 /* BrushInkPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrushInkPreview.swift; sourceTree = "<group>"; };
+		000000000000000000000222 /* GuidedStrokeBatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuidedStrokeBatcher.swift; sourceTree = "<group>"; };
+		000000000000000000000223 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000502 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000301 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000302 /* Feather3D */,
+				000000000000000000000303 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000302 /* Feather3D */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000201 /* Feather3DApp.swift */,
+				000000000000000000000202 /* ContentView.swift */,
+				000000000000000000000203 /* CanvasView.swift */,
+				000000000000000000000204 /* SketchController.swift */,
+				000000000000000000000205 /* RealityCanvas.swift */,
+				000000000000000000000206 /* StrokeTouchView.swift */,
+				000000000000000000000207 /* StrokeMeshBuilder.swift */,
+				000000000000000000000208 /* Models.swift */,
+				000000000000000000000304 /* Analysis */,
+				000000000000000000000305 /* Views */,
+				000000000000000000000306 /* Brushes */,
+				000000000000000000000307 /* Rendering */,
+				000000000000000000000223 /* Assets.xcassets */,
+				000000000000000000000209 /* Info.plist */,
+			);
+			path = Feather3D;
+			sourceTree = "<group>";
+		};
+		000000000000000000000304 /* Analysis */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000211 /* ImageBuffer.swift */,
+				000000000000000000000212 /* SSIM.swift */,
+				000000000000000000000213 /* CanvasMapping.swift */,
+				000000000000000000000214 /* StrokeRasterizer.swift */,
+				000000000000000000000215 /* StrokeDecomposer.swift */,
+				000000000000000000000216 /* PresetCodec.swift */,
+				000000000000000000000218 /* PresetLibrary.swift */,
+			);
+			path = Analysis;
+			sourceTree = "<group>";
+		};
+		000000000000000000000305 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000217 /* AnalysisSheet.swift */,
+				000000000000000000000219 /* Stage3Views.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		000000000000000000000306 /* Brushes */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000220 /* BrushMaterialFactory.swift */,
+				000000000000000000000221 /* BrushInkPreview.swift */,
+			);
+			path = Brushes;
+			sourceTree = "<group>";
+		};
+		000000000000000000000307 /* Rendering */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000222 /* GuidedStrokeBatcher.swift */,
+			);
+			path = Rendering;
+			sourceTree = "<group>";
+		};
+		000000000000000000000303 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000210 /* Feather3D.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000401 /* Feather3D */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000602 /* Build configuration list for PBXNativeTarget "Feather3D" */;
+			buildPhases = (
+				000000000000000000000501 /* Sources */,
+				000000000000000000000502 /* Frameworks */,
+				000000000000000000000503 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Feather3D;
+			productName = Feather3D;
+			productReference = 000000000000000000000210 /* Feather3D.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000402 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					000000000000000000000401 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000601 /* Build configuration list for PBXProject "Feather3D" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000301;
+			productRefGroup = 000000000000000000000303 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000401 /* Feather3D */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000503 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000121 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000501 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000101 /* Feather3DApp.swift in Sources */,
+				000000000000000000000102 /* ContentView.swift in Sources */,
+				000000000000000000000103 /* CanvasView.swift in Sources */,
+				000000000000000000000104 /* SketchController.swift in Sources */,
+				000000000000000000000105 /* RealityCanvas.swift in Sources */,
+				000000000000000000000106 /* StrokeTouchView.swift in Sources */,
+				000000000000000000000107 /* StrokeMeshBuilder.swift in Sources */,
+				000000000000000000000108 /* Models.swift in Sources */,
+				000000000000000000000109 /* ImageBuffer.swift in Sources */,
+				000000000000000000000110 /* SSIM.swift in Sources */,
+				000000000000000000000111 /* CanvasMapping.swift in Sources */,
+				000000000000000000000112 /* StrokeRasterizer.swift in Sources */,
+				000000000000000000000113 /* StrokeDecomposer.swift in Sources */,
+				000000000000000000000114 /* PresetCodec.swift in Sources */,
+				000000000000000000000115 /* AnalysisSheet.swift in Sources */,
+				000000000000000000000116 /* PresetLibrary.swift in Sources */,
+				000000000000000000000117 /* Stage3Views.swift in Sources */,
+				000000000000000000000118 /* BrushMaterialFactory.swift in Sources */,
+				000000000000000000000119 /* BrushInkPreview.swift in Sources */,
+				000000000000000000000120 /* GuidedStrokeBatcher.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000701 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000702 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000703 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Feather3D/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.feather3d.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		000000000000000000000704 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Feather3D/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.feather3d.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000601 /* Build configuration list for PBXProject "Feather3D" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000701 /* Debug */,
+				000000000000000000000702 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000602 /* Build configuration list for PBXNativeTarget "Feather3D" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000703 /* Debug */,
+				000000000000000000000704 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000402 /* Project object */;
+}
